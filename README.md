@@ -1,5 +1,7 @@
 # Elos da Palavra — MVP (PRD 2.0)
 
+**Site:** https://elodigital2023.github.io/elos-da-palavra/
+
 Leia uma passagem. Descubra suas conexões. Explore a Bíblia como uma grande história.
 App web/PWA gratuito, sem cadastro: leitor bíblico, mapa de referências cruzadas por versículo,
 descoberta do dia, favoritos, progresso e gamificação leve, tudo guardado no aparelho.
@@ -36,6 +38,8 @@ o GitHub Pages publica a partir do branch gh-pages (raiz). Publicado pela primei
 `npm run build` gera em dist/: o app, as 1.256 páginas estáticas de leitura em /biblia/ (para buscadores),
 sitemap.xml, robots.txt, llms.txt, og.jpg, 404.html e .nojekyll. Todos os links usam o subcaminho /elos-da-palavra/.
 Republicar: altere o código, faça commit e push na main; o deploy roda sozinho (ou em Actions > "Publicar no GitHub Pages" > Run workflow).
+IndexNow (Bing, Yandex e outros): o arquivo de chave fica em public/<chave>.txt; para avisar mudanças, envie as URLs com
+`node scripts/indexnow.mjs` depois de publicar.
 Observação: no github.io o robots.txt fica em /elos-da-palavra/robots.txt, que os buscadores não leem; envie o sitemap pelo Google Search Console.
 Para outro endereço (ex.: domínio próprio ou Cloudflare Pages), troque VITE_SITE_URL e rode o build de novo; no Cloudflare o dist/_worker.js
 também serve as páginas de leitura.
