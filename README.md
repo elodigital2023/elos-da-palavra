@@ -45,7 +45,7 @@ Para outro endereço (ex.: domínio próprio ou Cloudflare Pages), troque VITE_S
 também serve as páginas de leitura.
 
 ## Pendências e limitações (MVP)
-- As 12 "Descobertas do dia" estão revisadas contra o texto, mas aguardam a validação editorial do Erick (`validated: false`).
+- As 12 "Descobertas do dia" foram aprovadas pelo Erick em 26/12/2026 (`validated: true`).
 - Indicadores do PRD são contados só no aparelho (privacidade). Para o time ver os números, decidir uma ferramenta sem cookies
   (ex.: Cloudflare Web Analytics) na publicação.
 - Pontuação sem espaço em ~250 versículos da própria fonte (ex.: "lícito;E"): mantida para não alterar o texto.
