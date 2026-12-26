@@ -19,3 +19,4 @@ const res = await fetch('https://api.indexnow.org/indexnow', {
 });
 console.log(`IndexNow: ${res.status} ${res.statusText} (${urlList.length} URLs)`);
 console.log(await res.text());
+if (!res.ok) process.exit(1);
