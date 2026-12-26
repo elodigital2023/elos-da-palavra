@@ -31,8 +31,8 @@ npx playwright test  # 15 fluxos de ponta a ponta em celular, tablet e desktop (
 ## Publicar (aprovado pelo Erick em 26/12/2026)
 Repositório: github.com/elodigital2023/elos-da-palavra (branch main).
 Endereço: https://elodigital2023.github.io/elos-da-palavra/ (definido em `.env`, VITE_SITE_URL).
-Como publica: cada push na main roda `.github/workflows/pages.yml` (testes + `npm run build`) e o GitHub Pages publica dist/.
-No Pages (Settings > Pages), a origem é "GitHub Actions".
+Como publica: cada push na main roda `.github/workflows/pages.yml` (testes + `npm run build`), que grava dist/ no branch gh-pages;
+o GitHub Pages publica a partir do branch gh-pages (raiz). Publicado pela primeira vez em 26/12/2026.
 `npm run build` gera em dist/: o app, as 1.256 páginas estáticas de leitura em /biblia/ (para buscadores),
 sitemap.xml, robots.txt, llms.txt, og.jpg, 404.html e .nojekyll. Todos os links usam o subcaminho /elos-da-palavra/.
 Republicar: altere o código, faça commit e push na main; o deploy roda sozinho (ou em Actions > "Publicar no GitHub Pages" > Run workflow).
