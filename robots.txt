@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elodigital2023.github.io/elos-da-palavra/sitemap.xml

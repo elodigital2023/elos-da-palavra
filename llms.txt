@@ -1,0 +1,12 @@
+# Elos da Palavra
+
+> Leitor gratuito da Bíblia em português (tradução Bíblia Livre) com um mapa interativo das referências cruzadas entre as passagens. Sem cadastro; o progresso fica no aparelho da pessoa.
+
+- Texto bíblico: Bíblia Livre (BLIVRE), edição Textus Receptus, licença CC BY 3.0 BR (Diego Santos, Mario Sérgio e Marco Teles, 2018).
+- Referências cruzadas: OpenBible.info (CC BY 4.0), adaptadas: até 15 por versículo, as mais votadas. A fonte não classifica nem explica as conexões, e o app não inventa nenhuma.
+- 31.102 versículos, 66 livros, 278.616 conexões.
+
+## Páginas
+- [Início, com o gráfico de arcos entre os livros](https://elodigital2023.github.io/elos-da-palavra/)
+- [Livros da Bíblia em texto](https://elodigital2023.github.io/elos-da-palavra/biblia/): cada capítulo em https://elodigital2023.github.io/elos-da-palavra/biblia/<livro>/<capítulo>/ (ex.: https://elodigital2023.github.io/elos-da-palavra/biblia/hebreus/7/)
+- [Sobre, créditos e privacidade](https://elodigital2023.github.io/elos-da-palavra/#sobre)
