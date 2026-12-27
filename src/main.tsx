@@ -4,8 +4,12 @@ import { App } from './App';
 import { AppProvider } from './state';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { initInstall } from './lib/install';
+import { countVisit } from './lib/visits';
+import { onPublicSite } from './config';
 
 initInstall();
+// Conta a visita só no site publicado (não em localhost nem na homologação).
+countVisit(onPublicSite());
 import '@fontsource/literata/latin-400.css';
 import '@fontsource/literata/latin-600.css';
 import '@fontsource/figtree/latin-400.css';

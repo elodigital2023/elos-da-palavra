@@ -29,7 +29,8 @@ export function About() {
         <li>Não há cadastro, login, anúncios nem cookies de rastreamento.</li>
         <li>Seu progresso, favoritos e última leitura ficam guardados só no seu aparelho (no armazenamento do navegador). Nada disso é enviado para nós.</li>
         <li>Para entender como o app é usado, ele conta alguns eventos (por exemplo, quantas vezes o mapa foi aberto). Esses números também ficam só no aparelho.</li>
-        <li>As fontes de letra vêm junto com o app; nenhum serviço de terceiros é chamado durante a leitura.</li>
+        <li>Para saber quantas pessoas visitam o site, cada abertura do app soma 1 a um contador de visitas num serviço externo (Abacus). Só o número total é guardado: sem cookies e sem dados pessoais, além do que qualquer acesso técnico envia (como o endereço IP).</li>
+        <li>As fontes de letra vêm junto com o app; fora esse contador, nenhum serviço de terceiros é chamado durante a leitura.</li>
         <li>O serviço que hospeda o site pode registrar dados técnicos de acesso (como endereço IP e horário), como qualquer site.</li>
         <li>Para apagar tudo, limpe os dados deste site nas configurações do navegador.</li>
       </ul>
